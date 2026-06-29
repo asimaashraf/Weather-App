@@ -1,16 +1,115 @@
-# React + Vite
+# 🌤 Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive weather application built with **React.js**, **Vite**, and the **OpenWeather API**. It allows users to search for any city and view real-time weather information through a clean, interactive, and user-friendly interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📖 About
 
-## React Compiler
+The Weather App provides real-time weather updates for cities worldwide. Users can search for any location to view current temperature, humidity, wind speed, and weather conditions. The application also features dynamic weather icons and an animated background video for an engaging user experience.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Search weather by any city name
+* Fetch real-time weather data using the OpenWeather API
+* Display temperature, humidity, and wind speed
+* Dynamic weather icons based on current conditions
+* Animated background video
+* Fast performance with React.js and Vite
+* Responsive design for desktop and mobile devices
+
+---
+
+## 🛠 Tech Stack
+
+* React.js
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* OpenWeather API
+
+---
+
+## 📸 Screenshots
+
+### Default Weather View
+
+<img width="959" height="539" alt="Home Page " src="https://github.com/user-attachments/assets/9a8ab6d2-e3c3-498d-b5ad-9cbd93dc9ba2" />
+
+
+Displays the default weather interface with a clean and modern layout. Shows real-time temperature, humidity, and wind speed for the selected location.
+
+---
+
+### City Search in Action
+
+<img width="959" height="539" alt="Temmp" src="https://github.com/user-attachments/assets/00a0fc5d-f8af-4e39-8c03-282f8f078a89" />
+
+
+Demonstrates live city search functionality with dynamically changing weather icons and real-time weather information.
+
+---
+
+## 🚀 Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/asimaashraf/Weather-App.git
+```
+
+### Navigate to the Project Folder
+
+```bash
+cd Weather-App
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run the Application
+
+```bash
+npm run dev
+```
+
+---
+
+## 📂 Project Structure
+
+```text
+Weather-App/
+│── public/
+│── screenshots/
+│── src/
+│── index.html
+│── package.json
+│── vite.config.js
+│── README.md
+```
+
+---
+
+## 🌐 Live Demo
+
+* https://weather-app-nine-eta-48.vercel.app
+
+---
+
+## 📌 GitHub Repository
+
+* https://github.com/asimaashraf/Weather-App
+
+---
+
+## 👩‍💻 Author
+
+**Asima Ashraf**
+
+* GitHub: https://github.com/asimaashraf
