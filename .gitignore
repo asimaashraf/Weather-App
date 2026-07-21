@@ -25,3 +25,5 @@ dist-ssr
 
 # Environment variables (keep secrets safe)
 .env
+.env.*
+!.env.example
